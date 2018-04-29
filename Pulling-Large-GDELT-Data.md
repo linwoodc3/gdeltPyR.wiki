@@ -1,6 +1,6 @@
 This quick tutorial gives some code on how to pull GDELT data using `gdeltPyR` that is large or covers long periods of time. 
 
-# Why Do we need a tutorial on pulling large GDELT data?
+# Why do we need a tutorial on pulling large GDELT data?
 
 We need a tutorial on pulling data because a single day's worth of GDELT data can consume 400+ MBs of RAM; it's easy to see how a query of 10s or dozens of days (not to mention months or years) will exhaust your RAM.  
 
